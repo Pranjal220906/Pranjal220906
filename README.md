@@ -1,10 +1,4 @@
-<h1 align="center">Pranjal Chaudhary</h1>
-
-<h3 align="center">AI & Data Science Undergraduate</h3>
-
-<p align="center">
-  Python | SQL | Power BI | Data Analytics | AI
-</p>
+<h1 align="center">Hi 👋, I'm Pranjal Chaudhary</h1>
 Currently Working On: AI-powered applications, data analytics projects, and SecureHire.<br>Looking to Collaborate On: Data Analytics, Python, SQL, Power BI, and AI-based projects.<br>Looking for Help With: Advanced Data Analytics, Machine Learning, and scalable application development.<br>Currently Learning: Advanced Power BI, Data Science, Machine Learning, and Artificial Intelligence.<br>Ask Me About: Python, SQL, PostgreSQL, Power BI, Excel Dashboards, and Data Analytics.<br>Fun Fact: I independently developed and deployed an AI-powered WhatsApp Near-Miss Reporting System during my internship at Indian Oil Corporation Limited (IOCL).
 
 
