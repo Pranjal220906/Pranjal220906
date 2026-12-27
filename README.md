@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currently Working On: AI-powered applications, data analytics projects, and SecureHire.<br><br>Looking to Collaborate On: Data Analytics, Python, SQL, Power BI, and AI-based projects.<br><br>Looking for Help With: Advanced Data Analytics, Machine Learning, and scalable application development.<br><br>Currently Learning: Advanced Power BI, Data Science, Machine Learning, and Artificial Intelligence.<br><br>Ask Me About: Python, SQL, PostgreSQL, Power BI, Excel Dashboards, and Data Analytics.<br><br>Fun Fact: I independently developed and deployed an AI-powered WhatsApp Near-Miss Reporting System during my internship at Indian Oil Corporation Limited (IOCL).
+Currently Working On: AI-powered applications, data analytics projects, and SecureHire.<br>Looking to Collaborate On: Data Analytics, Python, SQL, Power BI, and AI-based projects.<br>Looking for Help With: Advanced Data Analytics, Machine Learning, and scalable application development.<br>Currently Learning: Advanced Power BI, Data Science, Machine Learning, and Artificial Intelligence.<br>Ask Me About: Python, SQL, PostgreSQL, Power BI, Excel Dashboards, and Data Analytics.<br>Fun Fact: I independently developed and deployed an AI-powered WhatsApp Near-Miss Reporting System during my internship at Indian Oil Corporation Limited (IOCL).
 
 
 ## 🌐 Socials:
